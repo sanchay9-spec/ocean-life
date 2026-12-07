@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gallery | Ocean Life Discovery</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+<a class="logo" href="index.html">🌊 Ocean Life Discovery</a>
+<nav aria-label="Main navigation"><ul>
+<li><a href="index.html" >Home</a></li>
+<li><a href="species.html" >Marine Species</a></li>
+<li><a href="ecosystems.html" >Ecosystems</a></li>
+<li><a href="gallery.html" class="active">Gallery</a></li>
+<li><a href="awareness.html" >Awareness</a></li>
+</ul></nav>
+<button id="themeBtn" type="button">Light mode</button>
+</header>
+<main>
+<h1>Underwater Gallery</h1>
+<p>Click any tile to open it.</p>
+<section class="gal" id="gal">
+<figure class="tile" tabindex="0" data-t="Coral Garden" data-d="Reefs cover under 1% of the sea floor but host about 25% of marine life." style="background:#e0577b">🪸<span>Coral Garden</span></figure>
+<figure class="tile" tabindex="0" data-t="Whale Song" data-d="Blue whales are the largest animals ever known to live on Earth." style="background:#2a6fdb">🐋<span>Whale Song</span></figure>
+<figure class="tile" tabindex="0" data-t="Turtle Glide" data-d="Sea turtles return to the beach where they were born to nest." style="background:#2e9b5f">🐢<span>Turtle Glide</span></figure>
+<figure class="tile" tabindex="0" data-t="Octopus Den" data-d="An octopus has three hearts and blue blood." style="background:#8a4fd0">🐙<span>Octopus Den</span></figure>
+<figure class="tile" tabindex="0" data-t="Jellyfish Bloom" data-d="Jellyfish have existed for over 500 million years." style="background:#c2569e">🪼<span>Jellyfish Bloom</span></figure>
+<figure class="tile" tabindex="0" data-t="Shark Patrol" data-d="Sharks are older than trees, around 450 million years." style="background:#456b82">🦈<span>Shark Patrol</span></figure>
+</section>
+</main>
+<div id="lightbox" role="dialog" aria-modal="true"><div id="lbBox"><div id="lbIcon"></div><h2 id="lbTitle"></h2><p id="lbText"></p><button type="button" id="lbClose">Close</button></div></div>
+<footer><p>&copy; 2026 Ocean Life Discovery | Aaditya... Aryan (BTCB26O1015) | Web Technology Lab 30261107</p></footer>
+<script src="js/script.js"></script>
+</body></html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Awareness | Ocean Life Discovery</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+<a class="logo" href="index.html">🌊 Ocean Life Discovery</a>
+<nav aria-label="Main navigation"><ul>
+<li><a href="index.html" >Home</a></li>
+<li><a href="species.html" >Marine Species</a></li>
+<li><a href="ecosystems.html" >Ecosystems</a></li>
+<li><a href="gallery.html" >Gallery</a></li>
+<li><a href="awareness.html" class="active">Awareness</a></li>
+</ul></nav>
+<button id="themeBtn" type="button">Light mode</button>
+</header>
+<main>
+<h1>Ocean Awareness</h1>
+<h2>Ocean quiz</h2>
+<form id="quiz" novalidate>
+<fieldset><legend>1. Which is the largest ocean?</legend>
+<label class="opt"><input type="radio" name="q1" value="a"> Atlantic</label>
+<label class="opt"><input type="radio" name="q1" value="b"> Pacific</label>
+<label class="opt"><input type="radio" name="q1" value="c"> Indian</label></fieldset>
+<fieldset><legend>2. Which animal is the largest on Earth?</legend>
+<label class="opt"><input type="radio" name="q2" value="a"> Blue whale</label>
+<label class="opt"><input type="radio" name="q2" value="b"> Great white shark</label>
+<label class="opt"><input type="radio" name="q2" value="c"> Giant squid</label></fieldset>
+<fieldset><legend>3. What harms reefs most?</legend>
+<label class="opt"><input type="radio" name="q3" value="a"> Rising temperatures and pollution</label>
+<label class="opt"><input type="radio" name="q3" value="b"> Moonlight</label>
+<label class="opt"><input type="radio" name="q3" value="c"> Fresh breeze</label></fieldset>
+<button type="submit">Check answers</button><p id="score" class="ok" aria-live="polite"></p>
+</form>
+<h2>Ocean protection pledge</h2>
+<form id="pledge" novalidate>
+<label>Name<input type="text" id="name"></label><span class="err" id="eName"></span>
+<label>Email<input type="email" id="email"></label><span class="err" id="eEmail"></span>
+<label>Age<input type="number" id="age"></label><span class="err" id="eAge"></span>
+<label>Your pledge<textarea id="msg" rows="3"></textarea></label><span class="err" id="eMsg"></span>
+<button type="submit">Sign pledge</button><p id="done" class="ok" aria-live="polite"></p>
+</form>
+<ul id="pledges"></ul>
+</main>
+<footer><p>&copy; 2026 Ocean Life Discovery | Aaditya... Aryan (BTCB26O1015) | Web Technology Lab 30261107</p></footer>
+<script src="js/script.js"></script>
+</body></html>

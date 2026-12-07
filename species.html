@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marine Species | Ocean Life Discovery</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+<a class="logo" href="index.html">🌊 Ocean Life Discovery</a>
+<nav aria-label="Main navigation"><ul>
+<li><a href="index.html" >Home</a></li>
+<li><a href="species.html" class="active">Marine Species</a></li>
+<li><a href="ecosystems.html" >Ecosystems</a></li>
+<li><a href="gallery.html" >Gallery</a></li>
+<li><a href="awareness.html" >Awareness</a></li>
+</ul></nav>
+<button id="themeBtn" type="button">Light mode</button>
+</header>
+<main>
+<h1>Marine Species</h1>
+<p>Search by name or filter by category. Data can also be loaded from the XML file.</p>
+<div class="tools">
+<input type="search" id="search" placeholder="Search species..." aria-label="Search species">
+<select id="filter" aria-label="Filter by category"><option value="all">All categories</option><option>Fish</option><option>Mammal</option><option>Reptile</option><option>Invertebrate</option></select>
+<button id="xmlBtn" type="button">Load from XML</button>
+</div>
+<p id="xmlMsg" class="ok" aria-live="polite"></p>
+<table id="spTable">
+<caption>Selected marine species</caption>
+<thead><tr><th>Name</th><th>Category</th><th>Habitat</th><th>Status</th></tr></thead>
+<tbody>
+<tr><td>Blue Whale</td><td>Mammal</td><td>Open ocean</td><td>Endangered</td></tr>
+<tr><td>Clownfish</td><td>Fish</td><td>Coral reef</td><td>Least Concern</td></tr>
+<tr><td>Green Sea Turtle</td><td>Reptile</td><td>Tropical seas</td><td>Endangered</td></tr>
+<tr><td>Great White Shark</td><td>Fish</td><td>Coastal waters</td><td>Vulnerable</td></tr>
+<tr><td>Giant Octopus</td><td>Invertebrate</td><td>Rocky seabed</td><td>Least Concern</td></tr>
+<tr><td>Bottlenose Dolphin</td><td>Mammal</td><td>Coastal waters</td><td>Least Concern</td></tr>
+</tbody></table>
+<p id="count"></p>
+</main>
+<footer><p>&copy; 2026 Ocean Life Discovery | Aaditya... Aryan (BTCB26O1015) | Web Technology Lab 30261107</p></footer>
+<script src="js/script.js"></script>
+</body></html>
