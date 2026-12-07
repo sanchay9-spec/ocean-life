@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<oceanLife>
+  <species id="1"><name>Blue Whale</name><category>Mammal</category><habitat>Open ocean</habitat><status>Endangered</status></species>
+  <species id="2"><name>Clownfish</name><category>Fish</category><habitat>Coral reef</habitat><status>Least Concern</status></species>
+  <species id="3"><name>Green Sea Turtle</name><category>Reptile</category><habitat>Tropical seas</habitat><status>Endangered</status></species>
+  <species id="4"><name>Manta Ray</name><category>Fish</category><habitat>Warm open water</habitat><status>Vulnerable</status></species>
+  <species id="5"><name>Giant Octopus</name><category>Invertebrate</category><habitat>Rocky seabed</habitat><status>Least Concern</status></species>
+  <species id="6"><name>Bottlenose Dolphin</name><category>Mammal</category><habitat>Coastal waters</habitat><status>Least Concern</status></species>
+</oceanLife>
